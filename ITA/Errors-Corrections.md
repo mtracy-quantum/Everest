@@ -116,20 +116,21 @@ This misrepresentation is significant because it **supports a false causal link 
 - If **Gau actually reached the summit at 3:15 PM**, it suggests he **obtained additional oxygen at the South Summit**, likely at least **two bottles.**
 - This raises **serious questions** about where those bottles came from—**whether they were his own or belonged to someone else.**
 - Given Krakauer’s **later acknowledgment of oxygen theft at the South Summit (which he omitted from *Into Thin Air*)**, this **adds another potential connection to the missing oxygen.**
-- Krakauer's not reporting that one of the Sherpa supporing Gau turned around is also important. With only two Sherpa supporing him, he would have that much less oxygen. Exactly where the third Sherpa (Tenzing) turned around and how much oxygen each Sherpa was carrying for Gau is unknown.
-
+- Krakauer's not reporting that one of the Sherpa supporting Gau turned around is also important. With only two Sherpa supporting him, he would have that much less oxygen. Exactly where the third Sherpa (Tenzing) turned around and how much oxygen each Sherpa was carrying for Gau is unknown.
+- Gau blocked up the Cornice Traverse on the descent which was a significant factor in the unfolding disaster.  This was a substantial factor in Fischer's death as Fischer was not able to pass Gau until after South Summit. 
 ---
 ### **Why the Charlotte Fox Omission and Summit Stunt Matter**
 - **Charlotte Fox stated she wanted to descend earlier, but Neal Beidleman kept the group together.**
 - This suggests **the group was told to wait at the summit longer than necessary**, possibly for a **photo or publicity event**.
 - Krakauer **acknowledges a stunt was planned** but claims **it was irrelevant**. However, **delaying descent** may have contributed to later problems on the mountain.
 - By **omitting Fox’s statement**, *Into Thin Air* makes the delay appear **natural**, when in reality, it **may have been a conscious decision that put climbers at greater risk**.
-
+---
 ### **Why Doug Hansen’s Alleged Summit is Far More Unlikely than Likely**
 Whether Doug Hansen reached the summit of Everest on May 10, 1996 remains unconfirmed. Krakauer’s *Into Thin Air* reports Hansen’s summit as fact, but there is no direct evidence—no photographs, summit rocks, radio confirmation, or eyewitness testimony. Krakauer had already written his 1996 *Outside* article before conducting a formal interview with Lopsang, the only potential witness, and even in Lopsang’s later accounts he does not say he saw Hansen on the summit. Instead, he describes waiting at the point where he had fixed a rope with his ice axe—well below the top. Ang Dorje and Norbu’s accounts in *Storm Over Everest* further contradict Krakauer, placing Hall and Hansen much lower on the ridge.
-
 Photographs, timings, and Sherpa testimony all suggest Hansen was moving too slowly above the Hillary Step to realistically reach the summit and return by the time of Rob Hall’s 4:30 and 4:41 radio calls. The famous 3:20 Beidleman photo shows Hansen clipped into a fixed rope far below the summit, and his pace makes a summit highly unlikely. While it is possible Hall encouraged Hansen upward, the evidence supports that he stalled before the top. Krakauer’s choice to present Hansen’s summit as fact—without proof while ignoring or altering Sherpa statements about the events they personally witnessed—reflects a larger journalistic lapse.
-
 Hansen had a flag made by the elementary school he was climbing for that he was supposed to leave on the summit. Subsequent photographs from that same year show no such flag on the summit though numerous other flags were added by other climbers. This could mean that Hansen was simply to tired to leave it or that it was blown off. But it also means that the most obvious way to prove he made the summit - the flag attached to the pole on the summit, does not exist.
-
+---
+### **The Compass issue**
+The group getting lost on South Col during the storm is attributed to the lack of a compass by Dave Breashears. In High Exposure, which Krakauer wrote the Foreword for, Breashears wrote: "The South Col is a broad expanse of rocks, a hard, flat, forbidding surface. I knew that the featureless terrain had been a deadly problem for the descending climbers on the night of May 10 because without a compass to guide them, there were no directional clues in the blizzard's whiteout. Lost and desperately searching for high camp, eleven climbers had collapses at the edge of the 8,000-foot precipice of Everest's Kangshung Face overlooking Tibet." 
+It is a major journalistic lapse to comment on Boukreev's not using oxygen as a possible factor while not mentioning the lack of a compass by guides Neal Beidleman and Michael Groom.
 ---
